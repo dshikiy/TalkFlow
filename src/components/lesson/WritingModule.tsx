@@ -62,8 +62,8 @@ export function WritingModule({ onComplete, content }: Props) {
           </div>
           
           <div className="mt-12 text-center text-slate-500 text-sm">
-            <p>Chat with Pengu Bot to complete this step.</p>
-            <p className="mt-2 text-xs">Use natural language based on what you've learned.</p>
+            <p>Chat with Flow Coach Bot to complete this step.</p>
+            <p className="mt-2 text-xs">Use natural language based on what you&apos;ve learned.</p>
           </div>
         </div>
       </div>
@@ -80,7 +80,7 @@ export function WritingModule({ onComplete, content }: Props) {
               P
             </div>
             <div>
-              <h4 className="font-bold text-slate-900 text-lg">Pengu Bot</h4>
+              <h4 className="font-bold text-slate-900 text-lg">Flow Coach Bot</h4>
               <p className="text-sm text-success font-medium flex items-center gap-1.5">
                 <span className="w-2 h-2 rounded-full bg-success inline-block animate-pulse"></span>
                 Online

@@ -2,7 +2,7 @@
 
 import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
-import { ArrowLeft, CheckCircle2 } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { ReadingModule } from "@/components/lesson/ReadingModule";
 import { WritingModule } from "@/components/lesson/WritingModule";
 import { ListeningModule } from "@/components/lesson/ListeningModule";

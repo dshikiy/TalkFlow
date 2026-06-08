@@ -1,9 +1,14 @@
 "use client";
 
-import { Mic, CheckCircle2, Video } from "lucide-react";
+import { Mic, CheckCircle2 } from "lucide-react";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
+
+const waveformBars = Array.from({ length: 40 }, (_, index) => ({
+  height: 16 + ((index * 17) % 40),
+  duration: 0.3 + ((index % 6) * 0.08),
+}));
 
 interface Props {
   onComplete?: () => void;
@@ -108,17 +113,17 @@ export function SpeakingModule({ onComplete, content }: Props) {
 
         {/* Waveform Visualization (Mock) */}
         <div className="h-16 flex items-end justify-center gap-1.5 px-8 opacity-60 mt-4 mb-8 shrink-0">
-          {[...Array(40)].map((_, i) => (
+          {waveformBars.map((bar, i) => (
             <motion.div 
               key={i} 
               animate={isRecording ? { 
-                height: [8, Math.random() * 40 + 16, 8]
+                height: [8, bar.height, 8]
               } : {
                 height: 8
               }}
               transition={{
                 repeat: isRecording ? Infinity : 0,
-                duration: 0.3 + Math.random() * 0.5,
+                duration: bar.duration,
                 ease: "easeInOut"
               }}
               className={cn(

@@ -47,7 +47,7 @@ export default function DictionaryPage() {
     <div className="space-y-8 pb-10">
       <div>
         <h1 className="text-3xl font-bold text-slate-900">Dictionary</h1>
-        <p className="text-slate-500 mt-1">Review words you've learned.</p>
+        <p className="text-slate-500 mt-1">Review words you&apos;ve learned.</p>
       </div>
 
       {/* Search */}

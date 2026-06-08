@@ -9,8 +9,18 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Engu | Learn English step by step",
-  description: "A modern, fully responsive web application for learning English.",
+  title: {
+    default: "TalkFlow | Learn English. Speak Confidently.",
+    template: "%s | TalkFlow",
+  },
+  description:
+    "TalkFlow helps English learners improve speaking, reading, listening, and writing through practical daily practice.",
+  applicationName: "TalkFlow",
+  manifest: "/manifest.webmanifest",
+  icons: {
+    icon: "/logo/logo.png",
+    apple: "/logo/logo.png",
+  },
 };
 
 export default function RootLayout({

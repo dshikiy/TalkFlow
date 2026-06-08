@@ -25,11 +25,22 @@ export default function DashboardLayout({
   }, [isAuthenticated, router]);
 
   if (!isMounted || !isAuthenticated) {
-    return null; // or a loading spinner
+    return (
+      <div className="min-h-screen bg-background p-6">
+        <div className="mx-auto max-w-5xl space-y-5 pt-20">
+          <div className="h-10 w-48 animate-pulse rounded-2xl bg-slate-200" />
+          <div className="grid gap-4 md:grid-cols-3">
+            {[0, 1, 2].map((item) => (
+              <div key={item} className="h-32 animate-pulse rounded-2xl bg-white shadow-sm" />
+            ))}
+          </div>
+        </div>
+      </div>
+    );
   }
 
   return (
-    <div className="min-h-screen bg-[#F8F9FA] flex">
+    <div className="min-h-screen bg-background flex">
       {/* Mobile Sidebar Overlay */}
       {isSidebarOpen && (
         <div 

@@ -3,7 +3,6 @@
 import { Menu, Bell, Flame, Search } from "lucide-react";
 import { useAppStore } from "@/store/useAppStore";
 import { useEffect, useState } from "react";
-import Image from "next/image";
 
 interface HeaderProps {
   onMenuClick?: () => void;
@@ -18,7 +17,7 @@ export function Header({ onMenuClick }: HeaderProps) {
   }, []);
 
   return (
-    <header className="h-20 bg-white border-b border-slate-200 px-4 md:px-8 flex items-center justify-between sticky top-0 z-40 shadow-sm gap-4">
+    <header className="h-20 bg-white/90 backdrop-blur-xl border-b border-border px-4 md:px-8 flex items-center justify-between sticky top-0 z-40 shadow-sm gap-4">
       <div className="flex items-center gap-4 flex-1">
         <button 
           onClick={onMenuClick}
@@ -33,8 +32,8 @@ export function Header({ onMenuClick }: HeaderProps) {
           </div>
           <input
             type="text"
-            placeholder="Search lessons, vocabulary..."
-            className="w-full bg-slate-50 border border-slate-200 rounded-full py-2.5 pl-10 pr-4 text-sm text-slate-800 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+            placeholder="Search lessons, teachers, vocabulary..."
+            className="w-full bg-slate-50 border border-border rounded-2xl py-3 pl-10 pr-4 text-sm text-slate-800 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
           />
         </div>
       </div>
@@ -58,9 +57,9 @@ export function Header({ onMenuClick }: HeaderProps) {
         </div>
 
         {/* Streak */}
-        <div className="flex items-center gap-2 bg-accent-orange/10 px-3 py-1.5 rounded-full border border-accent-orange/20">
-          <Flame size={18} className="text-accent-orange fill-accent-orange" />
-          <span className="font-bold text-accent-orange text-sm">
+        <div className="flex items-center gap-2 bg-primary/10 px-3 py-1.5 rounded-full border border-primary/15">
+          <Flame size={18} className="text-primary fill-primary" />
+          <span className="font-bold text-primary text-sm">
             {mounted ? streak : 0}
           </span>
         </div>
@@ -68,7 +67,7 @@ export function Header({ onMenuClick }: HeaderProps) {
         {/* Notifications */}
         <button className="relative p-2 text-slate-400 hover:text-primary transition-colors">
           <Bell size={20} />
-          <span className="absolute top-1 right-1 w-2 h-2 bg-error rounded-full border-2 border-white"></span>
+          <span className="absolute top-1 right-1 w-2 h-2 bg-success rounded-full border-2 border-white"></span>
         </button>
 
         {/* User Profile */}

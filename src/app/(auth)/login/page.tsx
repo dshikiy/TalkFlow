@@ -1,11 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { BookOpen } from "lucide-react";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import Image from "next/image";
 import { useAppStore } from "@/store/useAppStore";
+import { TalkFlowLogo } from "@/components/brand/TalkFlowLogo";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -27,23 +26,20 @@ export default function LoginPage() {
   return (
     <>
       <div className="flex justify-center mb-6">
-        <Link href="/" className="flex items-center gap-2">
-          <Image src="/logo/logo.png" alt="Engu Logo" width={64} height={64} className="object-contain rounded-xl shadow-lg bg-white" />
-          <span className="text-3xl font-bold text-slate-900">Engu</span>
-        </Link>
+        <TalkFlowLogo href="/" markClassName="h-24 w-auto" />
       </div>
 
       <h2 className="mt-6 text-center text-3xl font-extrabold text-slate-900">
-        Welcome back
+        Welcome back to TalkFlow
       </h2>
       <p className="mt-2 text-center text-sm text-slate-600">
-        Don't have an account?{" "}
+        Don&apos;t have an account?{" "}
         <Link href="/register" className="font-medium text-primary hover:text-primary/80">
           Sign up
         </Link>
       </p>
 
-      <div className="mt-8 bg-white py-8 px-4 shadow-xl shadow-slate-200/50 sm:rounded-3xl sm:px-10 border border-slate-100">
+      <div className="mt-8 bg-white py-8 px-4 shadow-xl shadow-slate-200/70 sm:rounded-2xl sm:px-10 border border-border">
         <form className="space-y-6" onSubmit={handleSubmit}>
           <div>
             <label htmlFor="name" className="block text-sm font-medium text-slate-700">
@@ -58,7 +54,7 @@ export default function LoginPage() {
                 required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                className="appearance-none block w-full px-4 py-3 border border-slate-200 rounded-xl shadow-sm placeholder-slate-400 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm transition-colors"
+                className="appearance-none block w-full px-4 py-3 border border-border rounded-2xl shadow-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/10 focus:border-primary sm:text-sm transition-colors"
                 placeholder="John Doe"
               />
             </div>
@@ -77,7 +73,7 @@ export default function LoginPage() {
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="appearance-none block w-full px-4 py-3 border border-slate-200 rounded-xl shadow-sm placeholder-slate-400 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm transition-colors"
+                className="appearance-none block w-full px-4 py-3 border border-border rounded-2xl shadow-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/10 focus:border-primary sm:text-sm transition-colors"
                 placeholder="you@example.com"
               />
             </div>
@@ -94,7 +90,7 @@ export default function LoginPage() {
                 type="password"
                 autoComplete="current-password"
                 required
-                className="appearance-none block w-full px-4 py-3 border border-slate-200 rounded-xl shadow-sm placeholder-slate-400 focus:outline-none focus:ring-primary focus:border-primary sm:text-sm transition-colors"
+                className="appearance-none block w-full px-4 py-3 border border-border rounded-2xl shadow-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary/10 focus:border-primary sm:text-sm transition-colors"
                 placeholder="••••••••"
               />
             </div>
@@ -124,7 +120,7 @@ export default function LoginPage() {
             <button
               type="submit"
               disabled={isLoading}
-              className="w-full flex justify-center py-3 px-4 border border-transparent rounded-xl shadow-sm text-sm font-medium text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-colors disabled:opacity-70"
+              className="w-full flex justify-center py-3 px-4 border border-transparent rounded-2xl shadow-lg shadow-primary/20 text-sm font-bold text-white bg-primary hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-colors disabled:opacity-70"
             >
               {isLoading ? "Signing in..." : "Sign in"}
             </button>

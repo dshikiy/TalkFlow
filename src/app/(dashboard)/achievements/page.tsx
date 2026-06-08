@@ -41,7 +41,7 @@ export default function AchievementsPage() {
         </div>
         
         <h2 className="text-4xl font-extrabold text-slate-900 mb-2">{mounted ? streak : 0} Days</h2>
-        <p className="text-slate-500 mb-8">You're on a roll! Come back tomorrow to keep it going.</p>
+        <p className="text-slate-500 mb-8">You&apos;re on a roll! Come back tomorrow to keep it going.</p>
 
         {/* Weekly Calendar */}
         <div className="flex justify-between items-center max-w-sm mx-auto">

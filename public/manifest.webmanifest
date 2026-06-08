@@ -1,0 +1,17 @@
+{
+  "name": "TalkFlow",
+  "short_name": "TalkFlow",
+  "description": "Learn English. Speak Confidently.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "/logo/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

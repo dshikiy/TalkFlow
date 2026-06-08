@@ -67,7 +67,7 @@ export default function LessonDetailPage() {
           {/* Connecting line */}
           <div className="absolute left-[31px] top-8 bottom-8 w-1 bg-slate-100 rounded-full z-0 hidden md:block" />
 
-          {lesson.steps.map((step, index) => {
+          {lesson.steps.map((step) => {
             const Icon = stepIcons[step.type];
             const title = stepTitles[step.type];
             return (

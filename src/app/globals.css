@@ -1,15 +1,19 @@
 @import "tailwindcss";
 
 :root {
-  --background: #F8F9FA; /* light gray background */
-  --foreground: #0f172a; /* slate-900 */
-  --primary: #5D3FD3; /* Primary Purple */
+  --background: #F8FAFC;
+  --foreground: #0F172A;
+  --primary: #2563EB;
   --primary-foreground: #ffffff;
-  --sidebar-bg: #2A1B88; /* Deep Purple Sidebar */
-  --accent-orange: #f97316; /* Orange for streaks/points */
-  --accent-yellow: #eab308; /* Yellow for points/rewards */
-  --success: #22c55e; /* Green for correct answers */
-  --error: #ef4444; /* Red for wrong answers */
+  --sidebar-bg: #0F172A;
+  --secondary: #38BDF8;
+  --accent: #8B5CF6;
+  --accent-orange: #f97316;
+  --accent-yellow: #eab308;
+  --success: #22C55E;
+  --error: #ef4444;
+  --border: #E2E8F0;
+  --radius: 16px;
 }
 
 @theme inline {
@@ -18,12 +22,15 @@
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
   --color-sidebar-bg: var(--sidebar-bg);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
   --color-accent-orange: var(--accent-orange);
   --color-accent-yellow: var(--accent-yellow);
   --color-success: var(--success);
   --color-error: var(--error);
-  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  --color-border: var(--border);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, monospace;
 }
 
 body {
@@ -34,4 +41,15 @@ body {
 
 * {
   box-sizing: border-box;
+}
+
+button,
+a,
+input,
+textarea {
+  outline-color: var(--primary);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--secondary) 35%, transparent);
 }

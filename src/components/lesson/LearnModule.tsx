@@ -54,7 +54,7 @@ export function LearnModule({ onComplete, content }: Props) {
         className="w-full bg-primary text-white font-bold py-4 rounded-2xl hover:bg-primary/90 transition-all shadow-xl shadow-primary/30 text-lg flex items-center justify-center gap-2"
       >
         <CheckCircle2 size={24} />
-        I've learned these!
+        I&apos;ve learned these!
       </motion.button>
     </div>
   );

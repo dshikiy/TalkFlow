@@ -17,7 +17,7 @@ export function ReviewModule({ onComplete, content }: Props) {
 
   const data = content || {
     question: "Translate this phrase:",
-    phrase: "\"Un tavolo per due\"",
+    phrase: "A table for two",
     options: ["A menu please", "A table for two", "The check please", "Where is the bathroom?"],
     correctIndex: 1
   };
@@ -41,7 +41,7 @@ export function ReviewModule({ onComplete, content }: Props) {
         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/connected-points.png')] opacity-20 pointer-events-none mix-blend-overlay" />
         <div className="relative z-10 max-w-2xl mx-auto">
           <h3 className="font-medium text-white/80 mb-4 text-lg tracking-wide uppercase">{data.question}</h3>
-          <p className="text-3xl md:text-5xl font-extrabold mb-2 leading-tight">"{data.phrase}"</p>
+          <p className="text-3xl md:text-5xl font-extrabold mb-2 leading-tight">&ldquo;{data.phrase}&rdquo;</p>
         </div>
       </div>
 

@@ -110,7 +110,7 @@ const initialLessons: Lesson[] = [
         "type": "writing",
         "status": "locked",
         "content": {
-          "task": "Type a greeting in response to Pengu.",
+          "task": "Type a greeting in response to Flow Coach.",
           "botInit": "Hi! What is your name and how are you today?",
           "botReply": "Nice to meet you! Let's have a great lesson."
         }
@@ -205,7 +205,7 @@ const initialLessons: Lesson[] = [
         "type": "writing",
         "status": "locked",
         "content": {
-          "task": "Tell Pengu about your siblings.",
+          "task": "Tell Flow Coach about your siblings.",
           "botInit": "Do you have a big family? Tell me about your siblings.",
           "botReply": "That sounds wonderful! Family is very important."
         }
@@ -300,7 +300,7 @@ const initialLessons: Lesson[] = [
         "type": "writing",
         "status": "locked",
         "content": {
-          "task": "Tell Pengu what you want to order.",
+          "task": "Tell Flow Coach what you want to order.",
           "botInit": "I'm hungry! Let's go to a restaurant. What do you want to order?",
           "botReply": "That sounds delicious! I'll call the waiter."
         }
@@ -395,7 +395,7 @@ const initialLessons: Lesson[] = [
         "type": "writing",
         "status": "locked",
         "content": {
-          "task": "Give Pengu directions to the train station.",
+          "task": "Give Flow Coach directions to the train station.",
           "botInit": "I am lost in the city! How do I get to the train station?",
           "botReply": "Oh, I see! Thanks for the directions."
         }
@@ -490,7 +490,7 @@ const initialLessons: Lesson[] = [
         "type": "writing",
         "status": "locked",
         "content": {
-          "task": "Tell Pengu what color jacket to buy.",
+          "task": "Tell Flow Coach what color jacket to buy.",
           "botInit": "I need to buy a new jacket. What color should I get?",
           "botReply": "That sounds like a great color! I'll buy it."
         }
@@ -680,7 +680,7 @@ const initialLessons: Lesson[] = [
         "type": "writing",
         "status": "locked",
         "content": {
-          "task": "Give Pengu fitness advice.",
+          "task": "Give Flow Coach fitness advice.",
           "botInit": "I want to get stronger. What should I do?",
           "botReply": "Thanks, I will start lifting weights!"
         }
@@ -870,7 +870,7 @@ const initialLessons: Lesson[] = [
         "type": "writing",
         "status": "locked",
         "content": {
-          "task": "Help Pengu with a computer problem.",
+          "task": "Help Flow Coach with a computer problem.",
           "botInit": "My computer is very slow. What should I do?",
           "botReply": "Good idea, I'll try restarting it."
         }
@@ -1623,7 +1623,7 @@ export const useAppStore = create<AppState>()(
       setLanguage: (lang) => set({ language: lang })
     }),
     {
-      name: "engu-storage-v9", // Bumped version to force cache clear
+      name: "talkflow-storage-v9", // Bumped version to force cache clear
     }
   )
 );
